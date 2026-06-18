@@ -1,0 +1,10 @@
+# Chaves e credenciais locais
+.env
+.env.*
+*.log
+
+# Editores e OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
